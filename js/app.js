@@ -528,7 +528,8 @@
       const previewFiles = product.previewFiles || [];
       if (previewFiles.length) {
         elements.lightboxPage.textContent = t("pdfPageInfo", { page: state.page + 1, total: previewFiles.length });
-        elements.lightboxBody.innerHTML = `<img src="${previewFiles[state.page]}" alt="${t("pdfZoomAlt", { product: productName, page: state.page + 1 })}">`;
+        const zoomFile = product.zoomFiles?.[state.page] ?? previewFiles[state.page];
+        elements.lightboxBody.innerHTML = `<img src="${zoomFile}" alt="${t("pdfZoomAlt", { product: productName, page: state.page + 1 })}">`;
         elements.lightboxPrev.hidden = previewFiles.length <= 1;
         elements.lightboxNext.hidden = previewFiles.length <= 1;
         elements.lightboxPrev.disabled = state.page === 0;

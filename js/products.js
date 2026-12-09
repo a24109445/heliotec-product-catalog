@@ -9,6 +9,7 @@
  * - type: "images" 或 "pdf"
  * - files: 相對於 index.html 的檔案路徑陣列
  * - previewFiles: PDF 的無工具列預覽圖，可放每一頁轉出的 PNG（選填）
+ * - zoomFiles: 點擊放大時使用的高解析預覽圖，順序對應 previewFiles（選填）
  */
 const productCategories = [
   {
@@ -63,7 +64,8 @@ const products = [
     },
     type: "pdf",
     files: ["assets/catalogs/product-c/ai-vision-guardian.pdf"],
-    previewFiles: ["assets/catalogs/product-c/preview-page-01.png"]
+    previewFiles: ["assets/catalogs/product-c/preview-page-01.webp"],
+    zoomFiles: ["assets/catalogs/product-c/preview-page-01.png"]
   },
   {
     id: "amr",
