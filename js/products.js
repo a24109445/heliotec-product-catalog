@@ -85,30 +85,108 @@ const products = [
     previewFiles: ["assets/catalogs/amr/preview-page-01.png"]
   },
   {
+    id: "kv-40",
+    category: "工業切割設備",
+    name: "Band Saw KV-40",
+    description: "KV-40 立式帶鋸機產品型錄與設備規格。",
+    translations: {
+      en: { name: "Band Saw KV-40", description: "Product catalog and specifications for the KV-40 vertical band saw." },
+      ja: { name: "立型バンドソー KV-40", description: "立型バンドソー KV-40の製品カタログと仕様です。" }
+    },
+    type: "pdf",
+    files: ["assets/catalogs/kv-40/catalog.pdf"],
+    previewFiles: ["assets/catalogs/kv-40/preview-page-01.jpg"]
+  },
+  {
     id: "band-saw-50",
     category: "工業切割設備",
     name: "Band Saw KV-50",
-    description: "Band Saw KV-50 工業帶鋸機產品型錄與設備資訊。",
+    description: "KV-50 立式帶鋸機產品型錄與設備規格。",
     translations: {
-      en: { name: "Band Saw KV-50", description: "Product catalog and equipment information for the Band Saw KV-50 industrial band saw." },
-      ja: { name: "バンドソー KV-50", description: "産業用バンドソー KV-50の製品カタログと設備情報です。" }
+      en: { name: "Band Saw KV-50", description: "Product catalog and specifications for the KV-50 vertical band saw." },
+      ja: { name: "立型バンドソー KV-50", description: "立型バンドソー KV-50の製品カタログと仕様です。" }
     },
     type: "pdf",
-    files: ["assets/catalogs/band-saw-50/catalog.pdf"],
-    previewFiles: ["assets/catalogs/band-saw-50/preview-page-01.png"]
+    files: ["assets/catalogs/kv-50/catalog.pdf"],
+    previewFiles: ["assets/catalogs/kv-50/preview-page-01.jpg"]
   },
   {
-    id: "band-saw-15-18",
+    id: "kv-60",
     category: "工業切割設備",
-    name: "Band Saw 15\"~18\"",
-    description: "Band Saw 15\"~18\" 工業帶鋸機產品型錄與設備資訊。",
+    name: "Band Saw KV-60",
+    description: "KV-60 立式帶鋸機產品型錄與設備規格。",
     translations: {
-      en: { name: "Band Saw 15\"~18\"", description: "Product catalog and equipment information for the Band Saw 15\"~18\" industrial band saw." },
-      ja: { name: "バンドソー 15〜18インチ", description: "産業用バンドソー 15〜18インチの製品カタログと設備情報です。" }
+      en: { name: "Band Saw KV-60", description: "Product catalog and specifications for the KV-60 vertical band saw." },
+      ja: { name: "立型バンドソー KV-60", description: "立型バンドソー KV-60の製品カタログと仕様です。" }
     },
     type: "pdf",
-    files: ["assets/catalogs/band-saw-15-18/catalog.pdf"],
-    previewFiles: ["assets/catalogs/band-saw-15-18/preview-page-01.png"]
+    files: ["assets/catalogs/kv-60/catalog.pdf"],
+    previewFiles: ["assets/catalogs/kv-60/preview-page-01.jpg"]
+  },
+  {
+    id: "kv-100",
+    category: "工業切割設備",
+    name: "Band Saw KV-100",
+    description: "KV-100 立式帶鋸機產品型錄與設備規格。",
+    translations: {
+      en: { name: "Band Saw KV-100", description: "Product catalog and specifications for the KV-100 vertical band saw." },
+      ja: { name: "立型バンドソー KV-100", description: "立型バンドソー KV-100の製品カタログと仕様です。" }
+    },
+    type: "pdf",
+    files: ["assets/catalogs/kv-100/catalog.pdf"],
+    previewFiles: ["assets/catalogs/kv-100/preview-page-01.jpg"]
+  },
+  {
+    id: "wood-metal-12",
+    category: "工業切割設備",
+    name: "Wood & Metal Band Saw 12 in",
+    description: "12 吋木材與金屬兩用立式帶鋸機產品型錄與設備規格。",
+    translations: {
+      en: { name: "Wood & Metal Band Saw 12 in", description: "Product catalog and specifications for the 12-inch vertical band saw for wood and metal." },
+      ja: { name: "木工・金属兼用バンドソー 12インチ", description: "木工・金属兼用バンドソー 12インチの製品カタログと仕様です。" }
+    },
+    type: "pdf",
+    files: ["assets/catalogs/wood-metal-12/catalog.pdf"],
+    previewFiles: ["assets/catalogs/wood-metal-12/preview-page-01.jpg"]
+  },
+  {
+    id: "wood-metal-15",
+    category: "工業切割設備",
+    name: "Wood & Metal Band Saw 15 in",
+    description: "15 吋木材與金屬兩用立式帶鋸機產品型錄與設備規格。",
+    translations: {
+      en: { name: "Wood & Metal Band Saw 15 in", description: "Product catalog and specifications for the 15-inch vertical band saw for wood and metal." },
+      ja: { name: "木工・金属兼用バンドソー 15インチ", description: "木工・金属兼用バンドソー 15インチの製品カタログと仕様です。" }
+    },
+    type: "pdf",
+    files: ["assets/catalogs/wood-metal-15/catalog.pdf"],
+    previewFiles: ["assets/catalogs/wood-metal-15/preview-page-01.jpg"]
+  },
+  {
+    id: "wood-metal-18",
+    category: "工業切割設備",
+    name: "Wood & Metal Band Saw 18 in",
+    description: "18 吋木材與金屬兩用立式帶鋸機產品型錄與設備規格。",
+    translations: {
+      en: { name: "Wood & Metal Band Saw 18 in", description: "Product catalog and specifications for the 18-inch vertical band saw for wood and metal." },
+      ja: { name: "木工・金属兼用バンドソー 18インチ", description: "木工・金属兼用バンドソー 18インチの製品カタログと仕様です。" }
+    },
+    type: "pdf",
+    files: ["assets/catalogs/wood-metal-18/catalog.pdf"],
+    previewFiles: ["assets/catalogs/wood-metal-18/preview-page-01.jpg"]
+  },
+  {
+    id: "wood-metal-20",
+    category: "工業切割設備",
+    name: "Wood & Metal Band Saw 20 in",
+    description: "20 吋木材與金屬兩用立式帶鋸機產品型錄與設備規格。",
+    translations: {
+      en: { name: "Wood & Metal Band Saw 20 in", description: "Product catalog and specifications for the 20-inch vertical band saw for wood and metal." },
+      ja: { name: "木工・金属兼用バンドソー 20インチ", description: "木工・金属兼用バンドソー 20インチの製品カタログと仕様です。" }
+    },
+    type: "pdf",
+    files: ["assets/catalogs/wood-metal-20/catalog.pdf"],
+    previewFiles: ["assets/catalogs/wood-metal-20/preview-page-01.jpg"]
   },
   {
     id: "oscillating-edge-sander",
