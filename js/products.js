@@ -64,7 +64,7 @@ const products = [
     },
     type: "pdf",
     files: ["assets/catalogs/product-c/ai-vision-guardian.pdf"],
-    previewFiles: ["assets/catalogs/product-c/preview-page-01.webp"],
+    previewFiles: ["assets/catalogs/product-c/preview-page-01-small.webp"],
     zoomFiles: ["assets/catalogs/product-c/preview-page-01.png"]
   },
   {
